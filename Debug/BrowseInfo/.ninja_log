@@ -1,0 +1,21 @@
+# ninja log v5
+0	774	8174906790000000	D:/ASU/Senior ELCE electronics/Embedded Systems/project/Debug/BrowseInfo/main.xcl	5e4abb9f65394d93
+780	909	8174906793323090	D:/ASU/Senior ELCE electronics/Embedded Systems/project/Debug/BrowseInfo/main.pbi	50f0ea4ce68ee44f
+913	958	8174906793835648	D:/ASU/Senior ELCE electronics/Embedded Systems/project/Debug/BrowseInfo/project.pbd	a4587c64181c67d1
+961	1975	8174906803833786	D:/ASU/Senior ELCE electronics/Embedded Systems/project/Debug/BrowseInfo/project.pbw	7fee228d2c501483
+3	224	8174984394129431	D:/ASU/Senior ELCE electronics/Embedded Systems/project/Debug/BrowseInfo/main.pbi	50f0ea4ce68ee44f
+227	292	8174984394831558	D:/ASU/Senior ELCE electronics/Embedded Systems/project/Debug/BrowseInfo/project.pbd	a4587c64181c67d1
+300	1660	8174984408266276	D:/ASU/Senior ELCE electronics/Embedded Systems/project/Debug/BrowseInfo/project.pbw	7fee228d2c501483
+0	920	8174986530000000	D:/ASU/Senior ELCE electronics/Embedded Systems/project/Debug/BrowseInfo/gpio.xcl	64abd10861a94fb5
+926	968	8174986534570684	D:/ASU/Senior ELCE electronics/Embedded Systems/project/Debug/BrowseInfo/gpio.pbi	97933e1a25e7716f
+971	991	8174986534802815	D:/ASU/Senior ELCE electronics/Embedded Systems/project/Debug/BrowseInfo/project.pbd	8eac9d89c001d2f
+994	1282	8174986537489271	D:/ASU/Senior ELCE electronics/Embedded Systems/project/Debug/BrowseInfo/project.pbw	7fee228d2c501483
+1	60	8174989766042268	D:/ASU/Senior ELCE electronics/Embedded Systems/project/Debug/BrowseInfo/gpio.pbi	97933e1a25e7716f
+62	87	8174989766309839	D:/ASU/Senior ELCE electronics/Embedded Systems/project/Debug/BrowseInfo/project.pbd	8eac9d89c001d2f
+91	551	8174989770844043	D:/ASU/Senior ELCE electronics/Embedded Systems/project/Debug/BrowseInfo/project.pbw	7fee228d2c501483
+0	61	8174989872425389	D:/ASU/Senior ELCE electronics/Embedded Systems/project/Debug/BrowseInfo/gpio.pbi	97933e1a25e7716f
+64	81	8174989872633398	D:/ASU/Senior ELCE electronics/Embedded Systems/project/Debug/BrowseInfo/project.pbd	8eac9d89c001d2f
+85	397	8174989875580141	D:/ASU/Senior ELCE electronics/Embedded Systems/project/Debug/BrowseInfo/project.pbw	7fee228d2c501483
+1	101	8175026897771222	D:/ASU/Senior ELCE electronics/Embedded Systems/project/Debug/BrowseInfo/gpio.pbi	97933e1a25e7716f
+105	147	8175026898256212	D:/ASU/Senior ELCE electronics/Embedded Systems/project/Debug/BrowseInfo/project.pbd	8eac9d89c001d2f
+149	1179	8175026907225935	D:/ASU/Senior ELCE electronics/Embedded Systems/project/Debug/BrowseInfo/project.pbw	7fee228d2c501483
