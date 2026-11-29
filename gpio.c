@@ -7,8 +7,7 @@
 static volatile uint8_t g_doorChangedFlag = 0U;
 
 void GPIO_Init(void)
-{
-    /* 1. Enable clock to GPIO Port A and wait until peripheral is ready */
+{/* 1. Enable clock to GPIO Port A and wait until peripheral is ready */
     SYSCTL_RCGCGPIO_R |= 0x01U;
     while ((SYSCTL_PRGPIO_R & 0x01U) == 0U) {
         /* Wait for Port A clock stabilization */
@@ -19,23 +18,19 @@ void GPIO_Init(void)
     GPIO_PORTA_PCTL_R  &= ~PORTA_PCTL_CLEAR_MASK;
     GPIO_PORTA_AFSEL_R &= ~PORTA_USED_PINS;
 
-    /* 3. Pre-load relay outputs to OFF before enabling output drivers
-     *    to prevent a brief relay click/glitch on power-up */
-#if RELAY_ACTIVE_LOW
-    GPIO_PORTA_DATA_R |= (LAMP_RELAY_PIN | PLUG_RELAY_PIN);
-#else
-    GPIO_PORTA_DATA_R &= ~(LAMP_RELAY_PIN | PLUG_RELAY_PIN);
-#endif
-
-    /* 4. Configure directions: PA2 & PA3 as outputs, PA4 as input */
+    /* 3. Configure directions: PA2 & PA3 as outputs, PA4 as input */
     GPIO_PORTA_DIR_R |= (LAMP_RELAY_PIN | PLUG_RELAY_PIN);
     GPIO_PORTA_DIR_R &= ~DOOR_SWITCH_PIN;
 
-    /* 5. Enable internal weak pull-up resistor on PA4 (door switch to GND) */
+    /* 4. Enable internal weak pull-up resistor on PA4 (door switch to GND) */
     GPIO_PORTA_PUR_R |= DOOR_SWITCH_PIN;
 
-    /* 6. Enable digital functionality on PA2, PA3, PA4 */
+    /* 5. Enable digital functionality on PA2, PA3, PA4 */
     GPIO_PORTA_DEN_R |= PORTA_USED_PINS;
+
+    /* 6. Drive both relays OFF now that DIR and DEN are active */
+    GPIO_SetLamp(0U);
+    GPIO_SetPlug(0U);
 }
 
 void GPIO_SetLamp(uint8_t on)

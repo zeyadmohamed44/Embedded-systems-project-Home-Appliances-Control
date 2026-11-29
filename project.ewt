@@ -2842,6 +2842,9 @@
         </settings>
     </configuration>
     <file>
+        <name>$PROJ_DIR$\cstartup_M.c</name>
+    </file>
+    <file>
         <name>$PROJ_DIR$\gpio.c</name>
     </file>
     <file>

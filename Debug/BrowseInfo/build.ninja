@@ -24,15 +24,24 @@ rule PDBLINK
 
 
 #Build steps
+build D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\cstartup_M.xcl : COMPILER_XCL 
+  xclcommand = -source_file "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\cstartup_M.c" -xcl_file "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\cstartup_M.xcl" -macro_file "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\cstartup_M.tmp" -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
+  flags = "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\cstartup_M.c" -o "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\Obj\\" --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -Ol --predef_macros "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\cstartup_M.tmp"
+  rspfile_name = D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\cstartup_M.xcl.rsp
+
 build D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\gpio.xcl : COMPILER_XCL 
   xclcommand = -source_file "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\gpio.c" -xcl_file "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\gpio.xcl" -macro_file "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\gpio.tmp" -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
-  flags = "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\gpio.c" -o "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\Obj\\" --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M3 -e --fpu=None --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -Ol --predef_macros "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\gpio.tmp"
+  flags = "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\gpio.c" -o "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\Obj\\" --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -Ol --predef_macros "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\gpio.tmp"
   rspfile_name = D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\gpio.xcl.rsp
 
 build D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\main.xcl : COMPILER_XCL 
   xclcommand = -source_file "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\main.c" -xcl_file "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\main.xcl" -macro_file "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\main.tmp" -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
-  flags = "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\main.c" -o "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\Obj\\" --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M3 -e --fpu=None --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -Ol --predef_macros "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\main.tmp"
+  flags = "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\main.c" -o "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\Obj\\" --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -Ol --predef_macros "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\main.tmp"
   rspfile_name = D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\main.xcl.rsp
+
+build D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\cstartup_M.pbi : INDEXER D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\cstartup_M.xcl |  $
+D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\cstartup_M.c
+  flags = "-out=D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\cstartup_M.pbi" -f "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\cstartup_M.xcl"
 
 build D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\gpio.pbi : INDEXER D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\gpio.xcl |  $
 D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\gpio.c
@@ -45,7 +54,8 @@ D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\main.c
 build D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\project.pbw : MAKEBROWSE D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\project.pbd
   flags = "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\project.pbd" -output "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\project.pbw"
 
-build D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\project.pbd : PDBLINK D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\gpio.pbi |  $
+build D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\project.pbd : PDBLINK D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\cstartup_M.pbi |  $
+D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\gpio.pbi $
 D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\main.pbi
-  flags = -M "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\project.pbd" "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\gpio.pbi" "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\main.pbi"
+  flags = -M "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\project.pbd" "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\cstartup_M.pbi" "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\gpio.pbi" "D$:\ASU\Senior$ ELCE$ electronics\Embedded$ Systems\project\Debug\BrowseInfo\main.pbi"
 

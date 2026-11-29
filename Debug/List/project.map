@@ -1,0 +1,225 @@
+###############################################################################
+#
+# IAR ELF Linker V9.10.1.308/W64 for ARM                  29/Nov/2026  12:21:42
+# Copyright 2007-2021 IAR Systems AB.
+#
+#    Output file  =
+#        D:\ASU\Senior ELCE electronics\Embedded
+#        Systems\project\Debug\Exe\project.out
+#    Map file     =
+#        D:\ASU\Senior ELCE electronics\Embedded
+#        Systems\project\Debug\List\project.map
+#    Command line =
+#        -f "D:\ASU\Senior ELCE electronics\Embedded
+#        Systems\project\Debug\Exe\project.out.rsp" ("D:\ASU\Senior ELCE
+#        electronics\Embedded Systems\project\Debug\Obj\cstartup_M.o"
+#        "D:\ASU\Senior ELCE electronics\Embedded
+#        Systems\project\Debug\Obj\gpio.o" "D:\ASU\Senior ELCE
+#        electronics\Embedded Systems\project\Debug\Obj\main.o"
+#        --no_out_extension -o "D:\ASU\Senior ELCE electronics\Embedded
+#        Systems\project\Debug\Exe\project.out" --redirect
+#        _Printf=_PrintfFullNoMb --redirect _Scanf=_ScanfFullNoMb --map
+#        "D:\ASU\Senior ELCE electronics\Embedded
+#        Systems\project\Debug\List\project.map" --config "C:\Program Files\IAR
+#        Systems\Embedded Workbench
+#        9.0\arm\config\linker\TexasInstruments\TM4C1231H6.icf" --semihosting
+#        --entry __iar_program_start --vfe --text_out locale)
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because no calls to memory allocation
+functions were found in the application outside of system library
+functions, and there are calls to deallocation functions in the
+application.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at address 0x0 { ro section .intvec };
+"P1":  place in [from 0x0 to 0x3'ffff] { ro };
+define block CSTACK with size = 4K, alignment = 8 { };
+define block HEAP with size = 8K, alignment = 8 { };
+"P2":  place in [from 0x2000'0000 to 0x2000'7fff] {
+          rw, block CSTACK, block HEAP };
+do not initialize { rw section .noinit };
+
+  Section          Kind         Address   Size  Object
+  -------          ----         -------   ----  ------
+"A0":                                    0x26c
+  .intvec          const            0x0  0x26c  cstartup_M.o [1]
+                                - 0x26c  0x26c
+
+"P1":                                    0x4f0
+  .text            ro code        0x26c  0x220  main.o [1]
+  .text            ro code        0x48c  0x1b8  gpio.o [1]
+  .text            ro code        0x644   0x38  zero_init3.o [4]
+  .text            ro code        0x67c   0x28  data_init.o [4]
+  .text            ro code        0x6a4   0x22  fpinit_M.o [3]
+  .iar.init_table  const          0x6c8   0x10  - Linker created -
+  .text            ro code        0x6d8   0x1e  cstartup_M.o [1]
+  .text            ro code        0x6f8   0x1c  cstartup_M.o [4]
+  .text            ro code        0x714   0x1e  cmain.o [4]
+  .text            ro code        0x732    0x4  low_level_init.o [2]
+  .text            ro code        0x736    0x4  exit.o [2]
+  .text            ro code        0x73c    0xa  cexit.o [4]
+  .text            ro code        0x748   0x14  exit.o [5]
+  .rodata          const          0x75c    0x0  zero_init3.o [4]
+                                - 0x75c  0x4f0
+
+"P2", part 1 of 2:                         0x8
+  .bss             zero     0x2000'0000    0x4  main.o [1]
+  .bss             zero     0x2000'0004    0x1  gpio.o [1]
+  .bss             zero     0x2000'0005    0x1  main.o [1]
+  .bss             zero     0x2000'0006    0x1  main.o [1]
+  .bss             zero     0x2000'0007    0x1  main.o [1]
+                          - 0x2000'0008    0x8
+
+"P2", part 2 of 2:                       0x800
+  .noinit          uninit   0x2000'0008  0x800  cstartup_M.o [1]
+                          - 0x2000'0808  0x800
+
+Unused ranges:
+
+         From           To      Size
+         ----           --      ----
+        0x75c     0x3'ffff  0x3'f8a4
+  0x2000'0808  0x2000'7fff    0x77f8
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address      Size
+          -------      ----
+Zero (__iar_zero_init3)
+    1 destination range, total size 0x8:
+          0x2000'0000   0x8
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module            ro code  ro data  rw data
+    ------            -------  -------  -------
+command line/config:
+    -------------------------------------------
+    Total:
+
+D:\ASU\Senior ELCE electronics\Embedded Systems\project\Debug\Obj: [1]
+    cstartup_M.o           30      620    2'048
+    gpio.o                440                 1
+    main.o                544                 7
+    -------------------------------------------
+    Total:              1'014      620    2'056
+
+dl7M_tln.a: [2]
+    exit.o                  4
+    low_level_init.o        4
+    -------------------------------------------
+    Total:                  8
+
+m7M_tls.a: [3]
+    fpinit_M.o             34
+    -------------------------------------------
+    Total:                 34
+
+rt7M_tl.a: [4]
+    cexit.o                10
+    cmain.o                30
+    cstartup_M.o           28
+    data_init.o            40
+    zero_init3.o           56
+    -------------------------------------------
+    Total:                164
+
+shb_l.a: [5]
+    exit.o                 20
+    -------------------------------------------
+    Total:                 20
+
+    Gaps                    6        2
+    Linker created                  16
+-----------------------------------------------
+    Grand Total:        1'246      638    2'056
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                       Address   Size  Type      Object
+-----                       -------   ----  ----      ------
+.iar.init_table$$Base         0x6c8          --   Gb  - Linker created -
+.iar.init_table$$Limit        0x6d8          --   Gb  - Linker created -
+?main                         0x715         Code  Gb  cmain.o [4]
+DelayMs                       0x465   0x24  Code  Lc  main.o [1]
+EnableGlobalInterrupts        0x489    0x4  Code  Lc  main.o [1]
+FaultISR                      0x6f3    0x2  Code  Lc  cstartup_M.o [1]
+GPIOA_Handler                 0x5e9   0x16  Code  Gb  gpio.o [1]
+GPIO_ClearDoorChangedFlag
+                              0x5e1    0x8  Code  Gb  gpio.o [1]
+GPIO_DoorInterruptInit        0x587   0x54  Code  Gb  gpio.o [1]
+GPIO_GetLampState             0x527   0x12  Code  Gb  gpio.o [1]
+GPIO_GetPlugState             0x55b   0x12  Code  Gb  gpio.o [1]
+GPIO_Init                     0x48d   0x78  Code  Gb  gpio.o [1]
+GPIO_IsDoorChanged            0x5db    0x6  Code  Gb  gpio.o [1]
+GPIO_ReadDoor                 0x56d   0x1a  Code  Gb  gpio.o [1]
+GPIO_SetLamp                  0x505   0x22  Code  Gb  gpio.o [1]
+GPIO_SetPlug                  0x539   0x22  Code  Gb  gpio.o [1]
+IntDefaultHandler             0x6f5    0x2  Code  Lc  cstartup_M.o [1]
+NmiSR                         0x6f1    0x2  Code  Lc  cstartup_M.o [1]
+PortF_TestInit                0x34d   0x88  Code  Lc  main.o [1]
+Region$$Table$$Base           0x6c8          --   Gb  - Linker created -
+Region$$Table$$Limit          0x6d8          --   Gb  - Linker created -
+ResetISR                      0x6d9   0x14  Code  Gb  cstartup_M.o [1]
+UpdateTestLEDs                0x3d5   0x50  Code  Lc  main.o [1]
+__cmain                       0x715         Code  Gb  cmain.o [4]
+__exit                        0x749   0x14  Code  Gb  exit.o [5]
+__iar_data_init3              0x67d   0x28  Code  Gb  data_init.o [4]
+__iar_init_vfp                0x6a5         Code  Gb  fpinit_M.o [3]
+__iar_program_start           0x6f9         Code  Gb  cstartup_M.o [4]
+__iar_zero_init3              0x645   0x38  Code  Gb  zero_init3.o [4]
+__low_level_init              0x733    0x4  Code  Gb  low_level_init.o [2]
+__vector_table                  0x0  0x26c  Data  Gb  cstartup_M.o [1]
+_call_main                    0x721         Code  Gb  cmain.o [4]
+_exit                         0x73d         Code  Gb  cexit.o [4]
+exit                          0x737    0x4  Code  Gb  exit.o [2]
+g_doorChangedFlag       0x2000'0004    0x1  Data  Lc  gpio.o [1]
+g_testDoorEdgeCount     0x2000'0000    0x4  Data  Gb  main.o [1]
+g_testDoorState         0x2000'0007    0x1  Data  Gb  main.o [1]
+g_testLampState         0x2000'0005    0x1  Data  Gb  main.o [1]
+g_testPlugState         0x2000'0006    0x1  Data  Gb  main.o [1]
+main                          0x26d   0xe0  Code  Gb  main.o [1]
+pui32Stack              0x2000'0008  0x800  Data  Lc  cstartup_M.o [1]
+
+
+[1] = D:\ASU\Senior ELCE electronics\Embedded Systems\project\Debug\Obj
+[2] = dl7M_tln.a
+[3] = m7M_tls.a
+[4] = rt7M_tl.a
+[5] = shb_l.a
+
+  1'246 bytes of readonly  code memory
+    638 bytes of readonly  data memory
+  2'056 bytes of readwrite data memory
+
+Errors: none
+Warnings: none
