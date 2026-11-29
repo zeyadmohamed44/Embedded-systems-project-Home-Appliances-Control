@@ -100459,6 +100459,384 @@
     "scope": null
   },
   {
+    "ID": "c:iar_intrinsics_common.h@348@macro@_IAR_COMMON_ACLE_INTRINSICS_H",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_IAR_COMMON_ACLE_INTRINSICS_H",
+    "location": {
+      "column": "9",
+      "line": "12",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+    },
+    "name": "_IAR_COMMON_ACLE_INTRINSICS_H",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iar_intrinsics_common.h@485@macro@__arm_rsr",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__arm_rsr",
+    "location": {
+      "column": "9",
+      "line": "19",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+    },
+    "name": "__arm_rsr",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iar_intrinsics_common.h@522@macro@__arm_rsr64",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__arm_rsr64",
+    "location": {
+      "column": "9",
+      "line": "20",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+    },
+    "name": "__arm_rsr64",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iar_intrinsics_common.h@563@macro@__arm_rsrp",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__arm_rsrp",
+    "location": {
+      "column": "9",
+      "line": "21",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+    },
+    "name": "__arm_rsrp",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iar_intrinsics_common.h@642@macro@__arm_wsr",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__arm_wsr",
+    "location": {
+      "column": "9",
+      "line": "24",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+    },
+    "name": "__arm_wsr",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iar_intrinsics_common.h@679@macro@__arm_wsr64",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__arm_wsr64",
+    "location": {
+      "column": "9",
+      "line": "25",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+    },
+    "name": "__arm_wsr64",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iar_intrinsics_common.h@720@macro@__arm_wsrp",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__arm_wsrp",
+    "location": {
+      "column": "9",
+      "line": "26",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+    },
+    "name": "__arm_wsrp",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iar_intrinsics_common.h@865@macro@__arm_cdp",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__arm_cdp",
+    "location": {
+      "column": "13",
+      "line": "31",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+    },
+    "name": "__arm_cdp",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iar_intrinsics_common.h@908@macro@__arm_ldc",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__arm_ldc",
+    "location": {
+      "column": "13",
+      "line": "32",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+    },
+    "name": "__arm_ldc",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iar_intrinsics_common.h@951@macro@__arm_ldcl",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__arm_ldcl",
+    "location": {
+      "column": "13",
+      "line": "33",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+    },
+    "name": "__arm_ldcl",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iar_intrinsics_common.h@995@macro@__arm_stc",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__arm_stc",
+    "location": {
+      "column": "13",
+      "line": "34",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+    },
+    "name": "__arm_stc",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iar_intrinsics_common.h@1038@macro@__arm_stcl",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__arm_stcl",
+    "location": {
+      "column": "13",
+      "line": "35",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+    },
+    "name": "__arm_stcl",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iar_intrinsics_common.h@1082@macro@__arm_mcr",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__arm_mcr",
+    "location": {
+      "column": "13",
+      "line": "36",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+    },
+    "name": "__arm_mcr",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iar_intrinsics_common.h@1125@macro@__arm_mrc",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__arm_mrc",
+    "location": {
+      "column": "13",
+      "line": "37",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+    },
+    "name": "__arm_mrc",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iar_intrinsics_common.h@1212@macro@__arm_cdp2",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__arm_cdp2",
+    "location": {
+      "column": "13",
+      "line": "40",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+    },
+    "name": "__arm_cdp2",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iar_intrinsics_common.h@1256@macro@__arm_ldc2",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__arm_ldc2",
+    "location": {
+      "column": "13",
+      "line": "41",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+    },
+    "name": "__arm_ldc2",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iar_intrinsics_common.h@1300@macro@__arm_ldc2l",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__arm_ldc2l",
+    "location": {
+      "column": "13",
+      "line": "42",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+    },
+    "name": "__arm_ldc2l",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iar_intrinsics_common.h@1345@macro@__arm_stc2",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__arm_stc2",
+    "location": {
+      "column": "13",
+      "line": "43",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+    },
+    "name": "__arm_stc2",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iar_intrinsics_common.h@1389@macro@__arm_stc2l",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__arm_stc2l",
+    "location": {
+      "column": "13",
+      "line": "44",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+    },
+    "name": "__arm_stc2l",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iar_intrinsics_common.h@1434@macro@__arm_mcr2",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__arm_mcr2",
+    "location": {
+      "column": "13",
+      "line": "45",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+    },
+    "name": "__arm_mcr2",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iar_intrinsics_common.h@1478@macro@__arm_mrc2",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__arm_mrc2",
+    "location": {
+      "column": "13",
+      "line": "46",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+    },
+    "name": "__arm_mrc2",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iar_intrinsics_common.h@1566@macro@__arm_mcrr",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__arm_mcrr",
+    "location": {
+      "column": "13",
+      "line": "49",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+    },
+    "name": "__arm_mcrr",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iar_intrinsics_common.h@1609@macro@__arm_mrrc",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__arm_mrrc",
+    "location": {
+      "column": "13",
+      "line": "50",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+    },
+    "name": "__arm_mrrc",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iar_intrinsics_common.h@1696@macro@__arm_mcrr2",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__arm_mcrr2",
+    "location": {
+      "column": "13",
+      "line": "53",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+    },
+    "name": "__arm_mcrr2",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iar_intrinsics_common.h@1741@macro@__arm_mrrc2",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__arm_mrrc2",
+    "location": {
+      "column": "13",
+      "line": "54",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+    },
+    "name": "__arm_mrrc2",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iar_intrinsics_common.h@2016@macro@__sqrtf",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__sqrtf",
+    "location": {
+      "column": "14",
+      "line": "66",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+    },
+    "name": "__sqrtf",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iar_intrinsics_common.h@2241@macro@__fmaf",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__fmaf",
+    "location": {
+      "column": "15",
+      "line": "75",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+    },
+    "name": "__fmaf",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
     "ID": "c:intrinsics.h@305@macro@__INTRINSICS_INCLUDED",
     "What": "MacroDef",
     "defdec": "Def",
@@ -103693,13 +104071,13 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@292@macro@SW2_PIN",
+    "ID": "c:main.c@339@macro@SW2_PIN",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "SW2_PIN",
     "location": {
       "column": "9",
-      "line": "8",
+      "line": "10",
       "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
     },
     "name": "SW2_PIN",
@@ -103707,13 +104085,13 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@373@macro@LED_RED_PIN",
+    "ID": "c:main.c@422@macro@LED_RED_PIN",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "LED_RED_PIN",
     "location": {
       "column": "9",
-      "line": "9",
+      "line": "11",
       "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
     },
     "name": "LED_RED_PIN",
@@ -103721,13 +104099,13 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@454@macro@LED_BLUE_PIN",
+    "ID": "c:main.c@505@macro@LED_BLUE_PIN",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "LED_BLUE_PIN",
     "location": {
       "column": "9",
-      "line": "10",
+      "line": "12",
       "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
     },
     "name": "LED_BLUE_PIN",
@@ -103735,13 +104113,13 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@535@macro@LED_GREEN_PIN",
+    "ID": "c:main.c@588@macro@LED_GREEN_PIN",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "LED_GREEN_PIN",
     "location": {
       "column": "9",
-      "line": "11",
+      "line": "13",
       "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
     },
     "name": "LED_GREEN_PIN",
@@ -103749,13 +104127,13 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@616@macro@SW1_PIN",
+    "ID": "c:main.c@671@macro@SW1_PIN",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "SW1_PIN",
     "location": {
       "column": "9",
-      "line": "12",
+      "line": "14",
       "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
     },
     "name": "SW1_PIN",
@@ -103763,13 +104141,13 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@699@macro@PORTF_ALL_PINS",
+    "ID": "c:main.c@756@macro@PORTF_ALL_PINS",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "PORTF_ALL_PINS",
     "location": {
       "column": "9",
-      "line": "14",
+      "line": "16",
       "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
     },
     "name": "PORTF_ALL_PINS",
@@ -103777,13 +104155,13 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@793@macro@PORTF_LED_PINS",
+    "ID": "c:main.c@854@macro@PORTF_LED_PINS",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "PORTF_LED_PINS",
     "location": {
       "column": "9",
-      "line": "15",
+      "line": "17",
       "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
     },
     "name": "PORTF_LED_PINS",
@@ -103791,13 +104169,13 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@867@macro@PORTF_SW_PINS",
+    "ID": "c:main.c@932@macro@PORTF_SW_PINS",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "PORTF_SW_PINS",
     "location": {
       "column": "9",
-      "line": "16",
+      "line": "18",
       "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
     },
     "name": "PORTF_SW_PINS",
@@ -103805,16 +104183,130 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@916@macro@PORTF_UNLOCK_KEY",
+    "ID": "c:main.c@985@macro@PORTF_UNLOCK_KEY",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "PORTF_UNLOCK_KEY",
     "location": {
       "column": "9",
-      "line": "17",
+      "line": "19",
       "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
     },
     "name": "PORTF_UNLOCK_KEY",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@1221@macro@BTN_DEBOUNCE_MS",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "BTN_DEBOUNCE_MS",
+    "location": {
+      "column": "9",
+      "line": "24",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
+    },
+    "name": "BTN_DEBOUNCE_MS",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@1258@macro@DOOR_DEBOUNCE_MS",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "DOOR_DEBOUNCE_MS",
+    "location": {
+      "column": "9",
+      "line": "25",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
+    },
+    "name": "DOOR_DEBOUNCE_MS",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@1295@macro@ONE_SECOND_MS",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "ONE_SECOND_MS",
+    "location": {
+      "column": "9",
+      "line": "26",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
+    },
+    "name": "ONE_SECOND_MS",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@SA@ButtonDebounce_t",
+    "What": "Struct",
+    "defdec": "Def",
+    "display": "",
+    "location": {
+      "column": "9",
+      "line": "31",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
+    },
+    "members": [
+      {
+        "ID": "c:@SA@ButtonDebounce_t@FI@stableState",
+        "What": "FieldDecl",
+        "defdec": "Def",
+        "display": "stableState",
+        "location": {
+          "column": "14",
+          "line": "32",
+          "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
+        },
+        "name": "stableState",
+        "origin": "project_file",
+        "scope": "_anonymous_main_c_31_9"
+      },
+      {
+        "ID": "c:@SA@ButtonDebounce_t@FI@lastRawState",
+        "What": "FieldDecl",
+        "defdec": "Def",
+        "display": "lastRawState",
+        "location": {
+          "column": "14",
+          "line": "33",
+          "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
+        },
+        "name": "lastRawState",
+        "origin": "project_file",
+        "scope": "_anonymous_main_c_31_9"
+      },
+      {
+        "ID": "c:@SA@ButtonDebounce_t@FI@lastChangeMs",
+        "What": "FieldDecl",
+        "defdec": "Def",
+        "display": "lastChangeMs",
+        "location": {
+          "column": "14",
+          "line": "34",
+          "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
+        },
+        "name": "lastChangeMs",
+        "origin": "project_file",
+        "scope": "_anonymous_main_c_31_9"
+      }
+    ],
+    "name": "",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@T@ButtonDebounce_t",
+    "What": "Typedef",
+    "defdec": "Def",
+    "display": "struct ButtonDebounce_t",
+    "location": {
+      "column": "3",
+      "line": "35",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
+    },
+    "name": "ButtonDebounce_t",
     "origin": "project_file",
     "scope": null
   },
@@ -103825,7 +104317,7 @@
     "display": "g_testLampState",
     "location": {
       "column": "22",
-      "line": "24",
+      "line": "40",
       "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
     },
     "name": "g_testLampState",
@@ -103839,7 +104331,7 @@
     "display": "g_testPlugState",
     "location": {
       "column": "22",
-      "line": "25",
+      "line": "41",
       "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
     },
     "name": "g_testPlugState",
@@ -103853,7 +104345,7 @@
     "display": "g_testDoorState",
     "location": {
       "column": "22",
-      "line": "26",
+      "line": "42",
       "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
     },
     "name": "g_testDoorState",
@@ -103867,10 +104359,38 @@
     "display": "g_testDoorEdgeCount",
     "location": {
       "column": "22",
-      "line": "27",
+      "line": "43",
       "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
     },
     "name": "g_testDoorEdgeCount",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@g_testSecondsCount",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "g_testSecondsCount",
+    "location": {
+      "column": "22",
+      "line": "44",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
+    },
+    "name": "g_testSecondsCount",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@g_testUptimeMs",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "g_testUptimeMs",
+    "location": {
+      "column": "22",
+      "line": "45",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
+    },
+    "name": "g_testUptimeMs",
     "origin": "project_file",
     "scope": null
   },
@@ -103881,10 +104401,24 @@
     "display": "void PortF_TestInit(void)",
     "location": {
       "column": "13",
-      "line": "32",
+      "line": "50",
       "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
     },
     "name": "PortF_TestInit",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@F@SysTick_StartupBlinkTest",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void SysTick_StartupBlinkTest(void)",
+    "location": {
+      "column": "13",
+      "line": "51",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
+    },
+    "name": "SysTick_StartupBlinkTest",
     "origin": "project_file",
     "scope": null
   },
@@ -103895,7 +104429,7 @@
     "display": "void UpdateTestLEDs(void)",
     "location": {
       "column": "13",
-      "line": "33",
+      "line": "52",
       "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
     },
     "name": "UpdateTestLEDs",
@@ -103903,30 +104437,16 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@F@DelayMs",
+    "ID": "c:main.c@F@Button_PressedEvent",
     "What": "Function",
     "defdec": "Dec",
-    "display": "void DelayMs(uint32_t)",
+    "display": "uint8_t Button_PressedEvent(ButtonDebounce_t *, uint8_t, uint32_t)",
     "location": {
-      "column": "13",
-      "line": "34",
+      "column": "16",
+      "line": "53",
       "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
     },
-    "name": "DelayMs",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:main.c@F@EnableGlobalInterrupts",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void EnableGlobalInterrupts(void)",
-    "location": {
-      "column": "13",
-      "line": "35",
-      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
-    },
-    "name": "EnableGlobalInterrupts",
+    "name": "Button_PressedEvent",
     "origin": "project_file",
     "scope": null
   },
@@ -103937,7 +104457,7 @@
     "display": "int main(void)",
     "location": {
       "column": "5",
-      "line": "40",
+      "line": "58",
       "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
     },
     "name": "main",
@@ -103945,86 +104465,128 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@1960@F@main@sw1Prev",
+    "ID": "c:main.c@2790@F@main@sw1",
     "What": "Variable",
     "defdec": "Def",
-    "display": "sw1Prev",
+    "display": "sw1",
     "location": {
-      "column": "13",
-      "line": "42",
-      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
-    },
-    "name": "sw1Prev",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:main.c@1987@F@main@sw2Prev",
-    "What": "Variable",
-    "defdec": "Def",
-    "display": "sw2Prev",
-    "location": {
-      "column": "13",
-      "line": "43",
-      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
-    },
-    "name": "sw2Prev",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:main.c@2533@F@main@sw1Now",
-    "What": "Variable",
-    "defdec": "Def",
-    "display": "sw1Now",
-    "location": {
-      "column": "17",
+      "column": "22",
       "line": "60",
       "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
     },
-    "name": "sw1Now",
+    "name": "sw1",
     "origin": "project_file",
     "scope": null
   },
   {
-    "ID": "c:main.c@2830@F@main@nextLamp",
+    "ID": "c:main.c@2834@F@main@sw2",
     "What": "Variable",
     "defdec": "Def",
-    "display": "nextLamp",
+    "display": "sw2",
     "location": {
-      "column": "25",
+      "column": "22",
+      "line": "61",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
+    },
+    "name": "sw2",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@2880@F@main@lastSecondMs",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "lastSecondMs",
+    "location": {
+      "column": "14",
+      "line": "63",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
+    },
+    "name": "lastSecondMs",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@2918@F@main@doorDebounceStart",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "doorDebounceStart",
+    "location": {
+      "column": "14",
+      "line": "64",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
+    },
+    "name": "doorDebounceStart",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@2956@F@main@doorDebounceBusy",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "doorDebounceBusy",
+    "location": {
+      "column": "14",
       "line": "65",
       "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
     },
-    "name": "nextLamp",
+    "name": "doorDebounceBusy",
     "origin": "project_file",
     "scope": null
   },
   {
-    "ID": "c:main.c@3099@F@main@sw2Now",
+    "ID": "c:main.c@3637@F@main@now",
     "What": "Variable",
     "defdec": "Def",
-    "display": "sw2Now",
+    "display": "now",
+    "location": {
+      "column": "18",
+      "line": "86",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
+    },
+    "name": "now",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@3797@F@main@sw1Raw",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "sw1Raw",
     "location": {
       "column": "17",
-      "line": "73",
+      "line": "90",
       "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
     },
-    "name": "sw2Now",
+    "name": "sw1Raw",
     "origin": "project_file",
     "scope": null
   },
   {
-    "ID": "c:main.c@3396@F@main@nextPlug",
+    "ID": "c:main.c@4131@F@main@sw2Raw",
     "What": "Variable",
     "defdec": "Def",
-    "display": "nextPlug",
+    "display": "sw2Raw",
     "location": {
-      "column": "25",
-      "line": "78",
+      "column": "17",
+      "line": "97",
       "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
     },
-    "name": "nextPlug",
+    "name": "sw2Raw",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@4734@F@main@settledDoor",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "settledDoor",
+    "location": {
+      "column": "25",
+      "line": "111",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
+    },
+    "name": "settledDoor",
     "origin": "project_file",
     "scope": null
   },
@@ -104035,10 +104597,38 @@
     "display": "void PortF_TestInit(void)",
     "location": {
       "column": "13",
-      "line": "98",
+      "line": "131",
       "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
     },
     "name": "PortF_TestInit",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@F@SysTick_StartupBlinkTest",
+    "What": "Function",
+    "defdec": "Def",
+    "display": "void SysTick_StartupBlinkTest(void)",
+    "location": {
+      "column": "13",
+      "line": "153",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
+    },
+    "name": "SysTick_StartupBlinkTest",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@6160@F@SysTick_StartupBlinkTest@i",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "i",
+    "location": {
+      "column": "13",
+      "line": "155",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
+    },
+    "name": "i",
     "origin": "project_file",
     "scope": null
   },
@@ -104049,7 +104639,7 @@
     "display": "void UpdateTestLEDs(void)",
     "location": {
       "column": "13",
-      "line": "120",
+      "line": "164",
       "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
     },
     "name": "UpdateTestLEDs",
@@ -104057,13 +104647,13 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@4963@F@UpdateTestLEDs@ledMask",
+    "ID": "c:main.c@6409@F@UpdateTestLEDs@ledMask",
     "What": "Variable",
     "defdec": "Def",
     "display": "ledMask",
     "location": {
       "column": "14",
-      "line": "122",
+      "line": "166",
       "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
     },
     "name": "ledMask",
@@ -104071,423 +104661,269 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@F@DelayMs",
+    "ID": "c:main.c@F@Button_PressedEvent",
     "What": "Function",
     "defdec": "Def",
-    "display": "void DelayMs(uint32_t)",
+    "display": "uint8_t Button_PressedEvent(ButtonDebounce_t *, uint8_t, uint32_t)",
     "location": {
-      "column": "13",
-      "line": "142",
+      "column": "16",
+      "line": "185",
       "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
     },
-    "name": "DelayMs",
+    "name": "Button_PressedEvent",
     "origin": "project_file",
     "scope": null
   },
   {
-    "ID": "c:main.c@5546@F@DelayMs@i",
+    "ID": "c:systick.h@27@macro@SYSTICK_H",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "SYSTICK_H",
+    "location": {
+      "column": "9",
+      "line": "2",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\systick.h"
+    },
+    "name": "SYSTICK_H",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:systick.h@216@macro@SYSTEM_CLOCK_HZ",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "SYSTEM_CLOCK_HZ",
+    "location": {
+      "column": "9",
+      "line": "8",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\systick.h"
+    },
+    "name": "SYSTEM_CLOCK_HZ",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Timer_Init",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Timer_Init(void)",
+    "location": {
+      "column": "6",
+      "line": "14",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\systick.h"
+    },
+    "name": "Timer_Init",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Timer_Init",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Timer_Init(void)",
+    "location": {
+      "column": "6",
+      "line": "14",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\systick.h"
+    },
+    "name": "Timer_Init",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Timer_GetMs",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "uint32_t Timer_GetMs(void)",
+    "location": {
+      "column": "10",
+      "line": "20",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\systick.h"
+    },
+    "name": "Timer_GetMs",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Timer_GetMs",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "uint32_t Timer_GetMs(void)",
+    "location": {
+      "column": "10",
+      "line": "20",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\systick.h"
+    },
+    "name": "Timer_GetMs",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Timer_DelayMs",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Timer_DelayMs(uint32_t)",
+    "location": {
+      "column": "6",
+      "line": "26",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\systick.h"
+    },
+    "name": "Timer_DelayMs",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Timer_DelayMs",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Timer_DelayMs(uint32_t)",
+    "location": {
+      "column": "6",
+      "line": "26",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\systick.h"
+    },
+    "name": "Timer_DelayMs",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:systick.c@59@macro@SYSTICK_RELOAD_1MS",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "SYSTICK_RELOAD_1MS",
+    "location": {
+      "column": "9",
+      "line": "4",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\systick.c"
+    },
+    "name": "SYSTICK_RELOAD_1MS",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:systick.c@162@macro@SYSTICK_CTRL_ENABLE",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "SYSTICK_CTRL_ENABLE",
+    "location": {
+      "column": "9",
+      "line": "7",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\systick.c"
+    },
+    "name": "SYSTICK_CTRL_ENABLE",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:systick.c@240@macro@SYSTICK_CTRL_INTEN",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "SYSTICK_CTRL_INTEN",
+    "location": {
+      "column": "9",
+      "line": "8",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\systick.c"
+    },
+    "name": "SYSTICK_CTRL_INTEN",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:systick.c@318@macro@SYSTICK_CTRL_CLK_SRC",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "SYSTICK_CTRL_CLK_SRC",
+    "location": {
+      "column": "9",
+      "line": "9",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\systick.c"
+    },
+    "name": "SYSTICK_CTRL_CLK_SRC",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:systick.c@g_msTicks",
     "What": "Variable",
     "defdec": "Def",
-    "display": "i",
+    "display": "g_msTicks",
     "location": {
-      "column": "23",
-      "line": "144",
-      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
+      "column": "26",
+      "line": "11",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\systick.c"
     },
-    "name": "i",
+    "name": "g_msTicks",
     "origin": "project_file",
     "scope": null
   },
   {
-    "ID": "c:main.c@F@EnableGlobalInterrupts",
+    "ID": "c:@F@Timer_Init",
     "What": "Function",
     "defdec": "Def",
-    "display": "void EnableGlobalInterrupts(void)",
+    "display": "void Timer_Init(void)",
     "location": {
-      "column": "13",
-      "line": "152",
-      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\main.c"
+      "column": "6",
+      "line": "13",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\systick.c"
     },
-    "name": "EnableGlobalInterrupts",
+    "name": "Timer_Init",
     "origin": "project_file",
     "scope": null
   },
   {
-    "ID": "c:iar_intrinsics_common.h@348@macro@_IAR_COMMON_ACLE_INTRINSICS_H",
-    "What": "MacroDef",
+    "ID": "c:@F@Timer_GetMs",
+    "What": "Function",
     "defdec": "Def",
-    "display": "_IAR_COMMON_ACLE_INTRINSICS_H",
+    "display": "uint32_t Timer_GetMs(void)",
     "location": {
-      "column": "9",
-      "line": "12",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
-    },
-    "name": "_IAR_COMMON_ACLE_INTRINSICS_H",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iar_intrinsics_common.h@485@macro@__arm_rsr",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "__arm_rsr",
-    "location": {
-      "column": "9",
-      "line": "19",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
-    },
-    "name": "__arm_rsr",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iar_intrinsics_common.h@522@macro@__arm_rsr64",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "__arm_rsr64",
-    "location": {
-      "column": "9",
-      "line": "20",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
-    },
-    "name": "__arm_rsr64",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iar_intrinsics_common.h@563@macro@__arm_rsrp",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "__arm_rsrp",
-    "location": {
-      "column": "9",
-      "line": "21",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
-    },
-    "name": "__arm_rsrp",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iar_intrinsics_common.h@642@macro@__arm_wsr",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "__arm_wsr",
-    "location": {
-      "column": "9",
-      "line": "24",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
-    },
-    "name": "__arm_wsr",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iar_intrinsics_common.h@679@macro@__arm_wsr64",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "__arm_wsr64",
-    "location": {
-      "column": "9",
-      "line": "25",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
-    },
-    "name": "__arm_wsr64",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iar_intrinsics_common.h@720@macro@__arm_wsrp",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "__arm_wsrp",
-    "location": {
-      "column": "9",
-      "line": "26",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
-    },
-    "name": "__arm_wsrp",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iar_intrinsics_common.h@865@macro@__arm_cdp",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "__arm_cdp",
-    "location": {
-      "column": "13",
+      "column": "10",
       "line": "31",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\systick.c"
     },
-    "name": "__arm_cdp",
-    "origin": "system_include",
+    "name": "Timer_GetMs",
+    "origin": "project_file",
     "scope": null
   },
   {
-    "ID": "c:iar_intrinsics_common.h@908@macro@__arm_ldc",
-    "What": "MacroDef",
+    "ID": "c:@F@Timer_DelayMs",
+    "What": "Function",
     "defdec": "Def",
-    "display": "__arm_ldc",
+    "display": "void Timer_DelayMs(uint32_t)",
     "location": {
-      "column": "13",
-      "line": "32",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
-    },
-    "name": "__arm_ldc",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iar_intrinsics_common.h@951@macro@__arm_ldcl",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "__arm_ldcl",
-    "location": {
-      "column": "13",
-      "line": "33",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
-    },
-    "name": "__arm_ldcl",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iar_intrinsics_common.h@995@macro@__arm_stc",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "__arm_stc",
-    "location": {
-      "column": "13",
-      "line": "34",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
-    },
-    "name": "__arm_stc",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iar_intrinsics_common.h@1038@macro@__arm_stcl",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "__arm_stcl",
-    "location": {
-      "column": "13",
-      "line": "35",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
-    },
-    "name": "__arm_stcl",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iar_intrinsics_common.h@1082@macro@__arm_mcr",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "__arm_mcr",
-    "location": {
-      "column": "13",
-      "line": "36",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
-    },
-    "name": "__arm_mcr",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iar_intrinsics_common.h@1125@macro@__arm_mrc",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "__arm_mrc",
-    "location": {
-      "column": "13",
+      "column": "6",
       "line": "37",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\systick.c"
     },
-    "name": "__arm_mrc",
-    "origin": "system_include",
+    "name": "Timer_DelayMs",
+    "origin": "project_file",
     "scope": null
   },
   {
-    "ID": "c:iar_intrinsics_common.h@1212@macro@__arm_cdp2",
-    "What": "MacroDef",
+    "ID": "c:systick.c@1233@F@Timer_DelayMs@start",
+    "What": "Variable",
     "defdec": "Def",
-    "display": "__arm_cdp2",
-    "location": {
-      "column": "13",
-      "line": "40",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
-    },
-    "name": "__arm_cdp2",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iar_intrinsics_common.h@1256@macro@__arm_ldc2",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "__arm_ldc2",
-    "location": {
-      "column": "13",
-      "line": "41",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
-    },
-    "name": "__arm_ldc2",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iar_intrinsics_common.h@1300@macro@__arm_ldc2l",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "__arm_ldc2l",
-    "location": {
-      "column": "13",
-      "line": "42",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
-    },
-    "name": "__arm_ldc2l",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iar_intrinsics_common.h@1345@macro@__arm_stc2",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "__arm_stc2",
-    "location": {
-      "column": "13",
-      "line": "43",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
-    },
-    "name": "__arm_stc2",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iar_intrinsics_common.h@1389@macro@__arm_stc2l",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "__arm_stc2l",
-    "location": {
-      "column": "13",
-      "line": "44",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
-    },
-    "name": "__arm_stc2l",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iar_intrinsics_common.h@1434@macro@__arm_mcr2",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "__arm_mcr2",
-    "location": {
-      "column": "13",
-      "line": "45",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
-    },
-    "name": "__arm_mcr2",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iar_intrinsics_common.h@1478@macro@__arm_mrc2",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "__arm_mrc2",
-    "location": {
-      "column": "13",
-      "line": "46",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
-    },
-    "name": "__arm_mrc2",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iar_intrinsics_common.h@1566@macro@__arm_mcrr",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "__arm_mcrr",
-    "location": {
-      "column": "13",
-      "line": "49",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
-    },
-    "name": "__arm_mcrr",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iar_intrinsics_common.h@1609@macro@__arm_mrrc",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "__arm_mrrc",
-    "location": {
-      "column": "13",
-      "line": "50",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
-    },
-    "name": "__arm_mrrc",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iar_intrinsics_common.h@1696@macro@__arm_mcrr2",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "__arm_mcrr2",
-    "location": {
-      "column": "13",
-      "line": "53",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
-    },
-    "name": "__arm_mcrr2",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iar_intrinsics_common.h@1741@macro@__arm_mrrc2",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "__arm_mrrc2",
-    "location": {
-      "column": "13",
-      "line": "54",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
-    },
-    "name": "__arm_mrrc2",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iar_intrinsics_common.h@2016@macro@__sqrtf",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "__sqrtf",
+    "display": "start",
     "location": {
       "column": "14",
-      "line": "66",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+      "line": "39",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\systick.c"
     },
-    "name": "__sqrtf",
-    "origin": "system_include",
+    "name": "start",
+    "origin": "project_file",
     "scope": null
   },
   {
-    "ID": "c:iar_intrinsics_common.h@2241@macro@__fmaf",
-    "What": "MacroDef",
+    "ID": "c:@F@SysTick_Handler",
+    "What": "Function",
     "defdec": "Def",
-    "display": "__fmaf",
+    "display": "void SysTick_Handler(void)",
     "location": {
-      "column": "15",
-      "line": "75",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\aarch32\\iar_intrinsics_common.h"
+      "column": "6",
+      "line": "46",
+      "path": "D:\\ASU\\Senior ELCE electronics\\Embedded Systems\\project\\systick.c"
     },
-    "name": "__fmaf",
-    "origin": "system_include",
+    "name": "SysTick_Handler",
+    "origin": "project_file",
     "scope": null
   }
 ]
